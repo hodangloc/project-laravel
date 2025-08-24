@@ -20,7 +20,7 @@ class BrandController extends Controller
         return view('admin.brand.add');
     }
 
-    public function insert(BrandRequest $request)
+    public function store(BrandRequest $request)
     {
         if (Brand::create(['name' => $request->brand])) {
             return back()->with('success', 'Thêm thành công');

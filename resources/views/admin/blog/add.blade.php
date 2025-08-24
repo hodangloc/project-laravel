@@ -27,7 +27,7 @@
     <!-- ============================================================== -->
     <!-- Start Page Content -->
     <!-- ============================================================== -->
-    <form method="POST" class="form-horizontal form-material" enctype="multipart/form-data">
+    <form action="{{ route('blog.store') }}" method="POST" class="form-horizontal form-material" enctype="multipart/form-data">
         @csrf 
         <div class="col-md-12">
         	<label class="col-md-12">Title</label>

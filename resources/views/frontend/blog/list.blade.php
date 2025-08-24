@@ -167,7 +167,7 @@
 								<img src="{{ asset('uploads/blog/'. $value->image)}}" style="width: 800px;">
 							</a>
 							<p>{!! $value->content !!}</p>
-							<a  class="btn btn-primary" href="{{ route('blog.single', ['id' => $value->id]) }}">Read More</a>
+							<a  class="btn btn-primary" href="{{ route('blog.show', ['id' => $value->id]) }}">Read More</a>
 						</div>
 					@endforeach
 					<div class="pagination-area">

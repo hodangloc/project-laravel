@@ -66,7 +66,7 @@ class MemberController extends Controller
         return redirect()->route('member.showLogin');
     }
 
-    public function edit()
+    public function show()
     {
         $user = Auth::user();
         return view('frontend.member.account', compact('user'));

@@ -57,7 +57,7 @@
                                         <p>{{ $value['price'] }}</p>
                                     </td>
                                     <td class="cart_total">
-                                        <a href="{{ route('account.edit-product', ['id' => $value->id]) }}" class="btn btn-success">Edit</a>
+                                        <a href="{{ route('product.edit', ['id' => $value->id]) }}" class="btn btn-success">Edit</a>
                                         <form action="{{ route('product.destroy', ['id' => $value->id]) }}" method="POST">
                                             @csrf
                                             @method('DELETE')

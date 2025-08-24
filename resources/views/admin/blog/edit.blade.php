@@ -30,7 +30,7 @@
     <!-- ============================================================== -->
     
     @foreach ($blogs as $blog) 
-    <form method="POST" class="form-horizontal form-material" enctype="multipart/form-data">
+    <form  method="POST" class="form-horizontal form-material" enctype="multipart/form-data">
         @csrf 
         @method('PUT')
         <div class="col-md-12">

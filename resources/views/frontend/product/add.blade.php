@@ -24,7 +24,7 @@
 				<h2 class="title text-center">Create product</h2>
 				<div class="signup-form"><!--sign up form-->
 				<h2>Create Product!</h2>
-				<form action="#" method="POST" enctype="multipart/form-data">
+				<form action="{{ route('product.store') }}" method="POST" enctype="multipart/form-data">
 				@csrf
 					<input type="text" name="name" placeholder="Name"/>
 					<input type="text" name="price" placeholder="Price"/>

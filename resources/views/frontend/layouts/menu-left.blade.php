@@ -5,7 +5,7 @@
 			<div class="panel panel-default">
 				<div class="panel-heading">
 					<h4 class="panel-title">
-						<a href="{{ route('account.edit') }}">
+						<a href="{{ route('account.show') }}">
 							<span class="badge pull-right"><i class="fa fa-plus"></i></span>
 							Account
 						</a>
@@ -22,7 +22,7 @@
 			<div class="panel panel-default">
 				<div class="panel-heading">
 					<h4 class="panel-title">
-						<a href="{{ route('account.my-product') }}">
+						<a href="{{ route('product.index') }}">
 							<span class="badge pull-right"><i class="fa fa-plus"></i></span>
 							My product
 						</a>
@@ -39,7 +39,7 @@
 			<div class="panel panel-default">
 				<div class="panel-heading">
 					<h4 class="panel-title">
-						<a  href="{{ route('account.add-product') }}">
+						<a  href="{{ route('product.create') }}">
 							<span class="badge pull-right"><i class="fa fa-plus"></i></span>
 							Add product
 						</a>

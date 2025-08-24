@@ -164,11 +164,11 @@
 						<div class="pager-area">
 							<ul class="pager pull-right">	 
 								@if ($pre) 
-									<li><a href="{{ route('blog.single', $pre) }}">Pre</a></li>
+									<li><a href="{{ route('blog.show', $pre) }}">Pre</a></li>
 								@endif
 								
 								@if ($next) 	
-									<li><a href="{{ route('blog.single', $next)}} ">Next</a></li>
+									<li><a href="{{ route('blog.show', $next)}} ">Next</a></li>
 								@endif
 							</ul>
 						</div>

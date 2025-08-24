@@ -21,7 +21,7 @@ class CategoryController extends Controller
         return view('admin.category.add');
     }
 
-    public function insert(CategoryRequest $request)
+    public function store(CategoryRequest $request)
     {
         if (Category::create(['name'=> $request->category])) {
             return back()->with('success', 'Thêm thành công.');
